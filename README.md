@@ -1,4 +1,4 @@
-# -SGD113-Honors-Assignment
+# SGD113-Honors-Assignment
 
 I do NOT participate in the use of AI as a generative process. I cannot find a genuine reason to do so because of the ethical, environmental, and other ramifications of using AI in this manner. 
 As an artist and someone who is trying to *learn* programming for the purpose of aiding my artistry, I do not and will not use to "create" programs or art of any kind. It defeats the point of me learning anything. There are tools for learning and there are generative algorithms for making what someone's thrown together *thinks* is the *tool* you're trying to utilize.
